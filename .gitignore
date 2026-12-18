@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dist-ssr/
+*.local
+
+# test + QA artefacts
+coverage/
+test-results/
+playwright-report/
+blob-report/
+qa-run*.log
+qa-final.log
+debug.log
+debug-*.png
+
+# editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# env
+.env
+.env.*
+!.env.example
